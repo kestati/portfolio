@@ -18,7 +18,7 @@ a { color: inherit; }
   position: absolute;
   top: -5px;
   left: var(--x);
-  width: 2px;
+  width: 3.5px;
   aspect-ratio: 1;
   border-radius: 50%;
   background: #fff9ed;
@@ -26,7 +26,7 @@ a { color: inherit; }
   animation: snow-fall var(--duration) var(--delay) linear infinite;
 }
 .snow span:nth-child(2n) { --drift: -18px; }
-.snow span:nth-child(3n) { width: 3px; opacity: .48; box-shadow: 0 0 4px #fff9ed66; }
+.snow span:nth-child(3n) { width: 5px; opacity: .48; box-shadow: 0 0 4px #fff9ed66; }
 @keyframes snow-fall {
   0% { transform: translate(0, 0); }
   33% { transform: translate(var(--drift), calc(var(--scene-height) / 3)); }
@@ -85,7 +85,7 @@ a { color: inherit; }
 @media (max-width: 680px) {
   .scene { --u: calc(100cqw / 390); --scene-height: calc(979.35 * var(--u)); }
   .scene-image { inset: 0 auto auto 50%; width: calc(870 * var(--u)); transform: translateX(-50%); }
-  .snow span:nth-child(n+13) { display: none; }
+  .snow span:nth-child(n+17) { display: none; }
   .main-nav { right: 12px; top: max(12px, env(safe-area-inset-top)); }
   .main-nav a { padding-inline: 13px; font-size: 14px; }
   .portrait { --x: 195; --y: 156; --r: 55; --ax: 96.88; --ay: 52.6; --aw: 198.88; --ah: 173.36; --label: 248; }
