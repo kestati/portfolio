@@ -6,7 +6,7 @@
   <meta name="description" content="Портфолио Тани Ким, продуктового дизайнера. Кейсы и контакты.">
   <meta name="theme-color" content="#051a14">
   <title>Таня Ким — продуктовый дизайнер</title>
-  <link rel="stylesheet" href="style.css?v=snow-2">
+  <link rel="stylesheet" href="style.css?v=portrait-tap">
 </head>
 <body class="home">
   <a class="skip" href="#works">К проектам</a>
@@ -74,5 +74,28 @@
       </section>
     </div>
   </main>
+  <script>
+    const portrait = document.querySelector('.ornament.portrait');
+    const mobileLayout = window.matchMedia('(max-width: 680px)');
+
+    function syncPortrait() {
+      if (mobileLayout.matches) {
+        portrait.setAttribute('aria-expanded', 'false');
+        portrait.setAttribute('aria-controls', 'portrait-label');
+      } else {
+        portrait.removeAttribute('aria-expanded');
+        portrait.removeAttribute('aria-controls');
+      }
+    }
+
+    syncPortrait();
+    mobileLayout.addEventListener('change', syncPortrait);
+    portrait.addEventListener('click', () => {
+      if (mobileLayout.matches) {
+        const isOpen = portrait.getAttribute('aria-expanded') === 'true';
+        portrait.setAttribute('aria-expanded', String(!isOpen));
+      }
+    });
+  </script>
 </body>
 </html>

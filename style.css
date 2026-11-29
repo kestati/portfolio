@@ -95,7 +95,9 @@ a { color: inherit; }
   .salary { --x: 312; --y: 415; --r: 44; --ax: 236.92; --ay: 350.41; --aw: 151.78; --ah: 119.49; --label: 140; }
   .robotaxi { --x: 195; --y: 519; --r: 43; --ax: 119.52; --ay: 427.51; --aw: 151.41; --ah: 142.27; --label: 160; }
   .ornament-label { top: calc(100% + 4 * var(--u)); width: calc(var(--label) * var(--u)); padding: calc(6 * var(--u)); opacity: 1; transform: translateX(-50%); font-size: calc(12 * var(--u)); pointer-events: auto; }
-  .portrait .ornament-label { top: calc(100% + 4 * var(--u)); width: calc(var(--label) * var(--u)); padding: calc(6 * var(--u)); font-size: calc(13 * var(--u)); }
+  .portrait .ornament-label { top: calc(100% + 4 * var(--u)); width: calc(var(--label) * var(--u)); padding: calc(6 * var(--u)); font-size: calc(13 * var(--u)); pointer-events: none; }
+  .portrait:not([aria-expanded="true"]) .ornament-label { opacity: 0; }
+  .portrait[aria-expanded="true"] { z-index: 3; }
   .vacancy .ornament-label { font-size: calc(11 * var(--u)); }
   .letter { left: calc(44 * var(--u)); top: calc(634 * var(--u)); width: calc(292 * var(--u)); }
   .letter h2 { font-size: calc(32 * var(--u)); }
