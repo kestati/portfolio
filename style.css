@@ -24,9 +24,8 @@ a { color: inherit; }
 .ornament:active .ornament-art { transform: scale(1.025); }
 .ornament-label { position: absolute; z-index: 1; top: calc(100% + 10px); left: 50%; width: min(245px, 27vw); transform: translate(-50%, -4px); padding: 8px 10px; border-radius: 12px; background: #08170ff5; border: 1px solid #f7c76e7d; text-align: center; font-size: 15px; line-height: 1.2; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .21s ease-out, transform .21s ease-out; }
 .ornament:is(:hover,:focus) .ornament-label { opacity: 1; transform: translate(-50%, 0); }
-.ornament-label span, .ornament-label strong { display: block; }
-.ornament-label span { margin-top: 2px; font-size: .82em; font-weight: 400; }
 .portrait { --x: 730; --y: 445; --r: 125; --ax: 507; --ay: 210; --aw: 452; --ah: 394; }
+.portrait .ornament-label { top: calc(100% + 13 * var(--u)); width: max(300px, calc(356 * var(--u))); padding: calc(10 * var(--u)) calc(14 * var(--u)); border-radius: calc(16 * var(--u)); background: #09140ff5; border-color: #f7c466a6; font-size: clamp(14px, calc(16 * var(--u)), 19px); font-weight: 500; }
 .vacancy { --x: 490; --y: 268; --r: 88; --ax: 331; --ay: 116; --aw: 321; --ah: 262; }
 .lamoda { --x: 1015; --y: 251; --r: 83; --ax: 872; --ay: 133; --aw: 286; --ah: 215; }
 .talantix { --x: 334; --y: 518; --r: 76; --ax: 209; --ay: 386; --aw: 252; --ah: 218; }
@@ -67,14 +66,14 @@ a { color: inherit; }
   .scene-image { inset: 0 auto auto 50%; width: calc(870 * var(--u)); transform: translateX(-50%); }
   .main-nav { right: 12px; top: max(12px, env(safe-area-inset-top)); }
   .main-nav a { padding-inline: 13px; font-size: 14px; }
-  .portrait { --x: 195; --y: 156; --r: 55; --ax: 96.88; --ay: 52.6; --aw: 198.88; --ah: 173.36; --label: 183; }
+  .portrait { --x: 195; --y: 156; --r: 55; --ax: 96.88; --ay: 52.6; --aw: 198.88; --ah: 173.36; --label: 248; }
   .vacancy { --x: 87; --y: 292; --r: 43; --ax: 9.31; --ay: 217.73; --aw: 156.85; --ah: 128.02; --label: 124; }
   .lamoda { --x: 304; --y: 276; --r: 42; --ax: 231.64; --ay: 216.29; --aw: 144.72; --ah: 108.8; --label: 124; }
   .talantix { --x: 75; --y: 424; --r: 39; --ax: 10.86; --ay: 356.26; --aw: 129.32; --ah: 111.87; --label: 132; }
   .salary { --x: 312; --y: 415; --r: 44; --ax: 236.92; --ay: 350.41; --aw: 151.78; --ah: 119.49; --label: 140; }
   .robotaxi { --x: 195; --y: 519; --r: 43; --ax: 119.52; --ay: 427.51; --aw: 151.41; --ah: 142.27; --label: 160; }
   .ornament-label { top: calc(100% + 4 * var(--u)); width: calc(var(--label) * var(--u)); padding: calc(6 * var(--u)); opacity: 1; transform: translateX(-50%); font-size: calc(12 * var(--u)); pointer-events: auto; }
-  .portrait .ornament-label { font-size: calc(16 * var(--u)); }
+  .portrait .ornament-label { top: calc(100% + 4 * var(--u)); width: calc(var(--label) * var(--u)); padding: calc(6 * var(--u)); font-size: calc(13 * var(--u)); }
   .vacancy .ornament-label { font-size: calc(11 * var(--u)); }
   .letter { left: calc(44 * var(--u)); top: calc(634 * var(--u)); width: calc(292 * var(--u)); }
   .letter h2 { font-size: calc(32 * var(--u)); }
